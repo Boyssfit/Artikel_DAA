@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "engine": "Vulnus Graph Analyzer v4.0",
+    "scenario": "3-LAYER FAST GREEDY TRAP",
+    "constraint": "STRICT_RANGE_0_10_20_NODES"
+  },
+  "nodes": [
+    { "id": "Mesin_001", "score": 3.4, "time": 30 },
+    { "id": "Mesin_002", "score": 7.1, "time": 25 },
+    { "id": "Mesin_003", "score": 2.2, "time": 12 },
+    { "id": "Mesin_004", "score": 6.8, "time": 27 },
+    { "id": "Mesin_005", "score": 9.6, "time": 15 },
+    { "id": "Mesin_006", "score": 1.5, "time": 10 },
+    { "id": "Mesin_007", "score": 4.9, "time": 13 },
+    { "id": "Mesin_008", "score": 8.3, "time": 25 },
+    { "id": "Mesin_009", "score": 5.5, "time": 10 },
+    { "id": "Mesin_010", "score": 2.7, "time": 20 },
+    { "id": "Mesin_011", "score": 7.8, "time": 19 },
+    { "id": "Mesin_012", "score": 8.2, "time": 31 },
+    { "id": "Mesin_013", "score": 3.1, "time": 15 },
+    { "id": "Mesin_014", "score": 6.4, "time": 17 },
+    { "id": "Mesin_015", "score": 1.9, "time": 12 },
+    { "id": "Mesin_016", "score": 9.1, "time": 27 },
+    { "id": "Mesin_017", "score": 4.2, "time": 14 },
+    { "id": "Mesin_018", "score": 8.5, "time": 26 },
+    { "id": "Mesin_019", "score": 5.7, "time": 21 },
+    { "id": "Mesin_020", "score": 9.5, "time": 35 }
+  ],
+  "attack_paths": [
+    ["Mesin_001", "Mesin_005", "Mesin_020"],
+    ["Mesin_007", "Mesin_005", "Mesin_020"],
+    ["Mesin_008", "Mesin_005", "Mesin_020"],
+    ["Mesin_006", "Mesin_009", "Mesin_020"],
+    ["Mesin_006", "Mesin_010", "Mesin_020"],
+    ["Mesin_006", "Mesin_011", "Mesin_020"],
+    ["Mesin_006", "Mesin_012", "Mesin_020"],
+    ["Mesin_002", "Mesin_014", "Mesin_020"],
+    ["Mesin_002", "Mesin_015", "Mesin_020"],
+    ["Mesin_003", "Mesin_013", "Mesin_020"],
+    ["Mesin_004", "Mesin_013", "Mesin_020"]
+  ],
+  "compromised_nodes": ["Mesin_005"],
+  "target_utama": "Mesin_020"
+}

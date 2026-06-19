@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    { "id": "Router_Utama", "score": 6.0, "time": 15 },
+    { "id": "WiFi_Perpus", "score": 4.0, "time": 10 },
+    { "id": "Web_SSO", "score": 7.5, "time": 25 },
+    { "id": "Komputer_Admin", "score": 8.0, "time": 20 },
+    { "id": "Database_SIAK", "score": 10.0, "time": 40 }
+  ],
+  "attack_paths": [
+    ["Router_Utama", "Web_SSO", "Database_SIAK"],
+    ["WiFi_Perpus", "Komputer_Admin", "Database_SIAK"],
+    ["Router_Utama", "Komputer_Admin", "Database_SIAK"]
+  ],
+  "compromised_nodes": ["Web_SSO"]
+}

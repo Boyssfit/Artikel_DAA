@@ -1,0 +1,258 @@
+{
+    "nodes": [
+        {
+            "id": "Mesin_001",
+            "score": 7.6,
+            "time": 43
+        },
+        {
+            "id": "Mesin_002",
+            "score": 8.1,
+            "time": 40
+        },
+        {
+            "id": "Mesin_003",
+            "score": 7.1,
+            "time": 40
+        },
+        {
+            "id": "Mesin_004",
+            "score": 6.8,
+            "time": 13
+        },
+        {
+            "id": "Mesin_005",
+            "score": 8.0,
+            "time": 14
+        },
+        {
+            "id": "Mesin_006",
+            "score": 7.2,
+            "time": 25
+        },
+        {
+            "id": "Mesin_007",
+            "score": 8.5,
+            "time": 31
+        },
+        {
+            "id": "Mesin_008",
+            "score": 9.4,
+            "time": 12
+        },
+        {
+            "id": "Mesin_009",
+            "score": 5.9,
+            "time": 19
+        },
+        {
+            "id": "Mesin_010",
+            "score": 5.9,
+            "time": 25
+        },
+        {
+            "id": "Mesin_011",
+            "score": 6.9,
+            "time": 31
+        },
+        {
+            "id": "Mesin_012",
+            "score": 4.7,
+            "time": 23
+        },
+        {
+            "id": "Mesin_013",
+            "score": 7.0,
+            "time": 11
+        },
+        {
+            "id": "Mesin_014",
+            "score": 4.1,
+            "time": 26
+        },
+        {
+            "id": "Mesin_015",
+            "score": 6.5,
+            "time": 14
+        },
+        {
+            "id": "Mesin_016",
+            "score": 5.0,
+            "time": 14
+        },
+        {
+            "id": "Mesin_017",
+            "score": 8.2,
+            "time": 42
+        },
+        {
+            "id": "Mesin_018",
+            "score": 5.9,
+            "time": 37
+        },
+        {
+            "id": "Mesin_019",
+            "score": 6.9,
+            "time": 32
+        },
+        {
+            "id": "Mesin_020",
+            "score": 4.9,
+            "time": 36
+        },
+        {
+            "id": "Mesin_021",
+            "score": 6.3,
+            "time": 27
+        },
+        {
+            "id": "Mesin_022",
+            "score": 8.0,
+            "time": 41
+        },
+        {
+            "id": "Mesin_023",
+            "score": 6.9,
+            "time": 25
+        },
+        {
+            "id": "Mesin_024",
+            "score": 6.3,
+            "time": 22
+        },
+        {
+            "id": "Mesin_025",
+            "score": 6.6,
+            "time": 43
+        },
+        {
+            "id": "Mesin_026",
+            "score": 4.2,
+            "time": 32
+        },
+        {
+            "id": "Mesin_027",
+            "score": 8.2,
+            "time": 37
+        },
+        {
+            "id": "Mesin_028",
+            "score": 5.8,
+            "time": 29
+        },
+        {
+            "id": "Mesin_029",
+            "score": 6.4,
+            "time": 40
+        },
+        {
+            "id": "Mesin_030",
+            "score": 4.4,
+            "time": 29
+        }
+    ],
+    "attack_paths": [
+        [
+            "Mesin_001",
+            "Mesin_002",
+            "Mesin_009",
+            "Mesin_016",
+            "Mesin_006",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_009",
+            "Mesin_007",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_001",
+            "Mesin_023",
+            "Mesin_029",
+            "Mesin_008",
+            "Mesin_014",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_002",
+            "Mesin_003",
+            "Mesin_007",
+            "Mesin_022",
+            "Mesin_013",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_007",
+            "Mesin_024",
+            "Mesin_013",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_025",
+            "Mesin_005",
+            "Mesin_020",
+            "Mesin_021",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_024",
+            "Mesin_001",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_023",
+            "Mesin_024",
+            "Mesin_011",
+            "Mesin_010",
+            "Mesin_017",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_009",
+            "Mesin_023",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_008",
+            "Mesin_029",
+            "Mesin_025",
+            "Mesin_017",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_024",
+            "Mesin_010",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_023",
+            "Mesin_002",
+            "Mesin_022",
+            "Mesin_025",
+            "Mesin_026",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_018",
+            "Mesin_022",
+            "Mesin_001",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_010",
+            "Mesin_019",
+            "Mesin_015",
+            "Mesin_030"
+        ],
+        [
+            "Mesin_011",
+            "Mesin_006",
+            "Mesin_030"
+        ]
+    ],
+    "compromised_nodes": [
+        "Mesin_003",
+        "Mesin_025"
+    ],
+    "target_utama": "Mesin_030"
+}
